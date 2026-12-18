@@ -1,5 +1,12 @@
 [
   {
+    "expect": "2026352",
+    "openTime": "2026-12-18 21:32:32",
+    "openCode": "31,02,23,12,44,17,16",
+    "wave": "blue,red,red,red,green,green,green",
+    "zodiac": "鼠,蛇,猴,羊,豬,虎,兔"
+  },
+  {
     "expect": "2026351",
     "openTime": "2026-12-17 21:32:32",
     "openCode": "13,05,07,22,06,18,42",
